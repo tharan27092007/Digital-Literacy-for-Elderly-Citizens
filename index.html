@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   Digital Literacy Guide
+  </title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<div class="logo">
+    Digital Literacy
+   </div>
+<div class="header-actions">
+<label class="language-picker">
+<span aria-hidden="true">🌐</span>
+<select aria-label="Language" id="language"></select>
+</label>
+<div class="user-bar" hidden id="user-bar">
+<span id="user-greeting"></span>
+<button aria-label="My profile" class="action" data-page="profile" type="button">👤<span class="profile-label"> My profile</span></button>
+<button class="action" id="logout" type="button">Log out</button>
+</div>
+<button aria-controls="sidebar" aria-expanded="false" aria-label="Open lesson menu" class="menu-btn" hidden type="button">
+    ☰ Menu
+   </button>
+</div>
+</header>
+<!-- LOGIN PAGE -->
+<main class="auth" hidden id="auth">
+<div class="card">
+<h1 id="auth-title">Log in</h1>
+<p>Log in to read the lessons, take the quizzes and keep your progress.</p>
+<form id="auth-form" novalidate>
+<div hidden id="name-field">
+<label for="auth-name">Your name</label>
+<input autocomplete="name" id="auth-name" maxlength="40" type="text"/>
+</div>
+<label for="auth-username">Username</label>
+<input autocapitalize="none" autocomplete="username" id="auth-username" maxlength="30" spellcheck="false" type="text"/>
+<label for="auth-password">Password (at least 6 characters)</label>
+<input autocomplete="current-password" id="auth-password" maxlength="64" type="password"/>
+<label class="show-password"><input id="auth-show" type="checkbox"/> Show password</label>
+<p class="rule warning" hidden id="auth-message" role="alert"></p>
+<button class="action primary" id="auth-submit" type="submit">Log in</button>
+</form>
+<button class="link-button" id="auth-switch" type="button">New here? Create an account</button>
+<div class="rule">
+<b>Stay safe:</b>
+Never use your UPI PIN, ATM PIN or bank password here.
+</div>
+<noscript><p class="rule warning">Please turn on JavaScript to use this guide.</p></noscript>
+</div>
+</main>
+<div class="container" hidden id="app">
+<aside aria-label="Lesson navigation" class="sidebar" id="sidebar">
+<h3>
+     Choose a lesson
+    </h3>
+<button class="active" data-page="home" type="button">
+     <h4>Welcome</h4>
+    </button>
+<button data-page="lesson1" type="button">
+     <h4>1. How to use GPay</h4>
+    </button>
+<button data-page="lesson2" type="button">
+     <h4>2. Prevent cyber fraud</h4>
+    </button>
+<button data-page="lesson3" type="button">
+     <h4>3. After an online scam</h4>
+    </button>
+<button data-page="lesson4" type="button">
+     <h4>4. Photo to PDF</h4>
+    </button>
+<button data-page="lesson5" type="button">
+     <h4>5. Photo to JPG</h4>
+    </button>
+<button data-page="lesson6" type="button">
+     <h4>6. PDF to JPG</h4>
+    </button>
+</aside>
+<main id="main-content" tabindex="-1">
+<!-- HOME PAGE -->
+<section id="home">
+<div class="card hero">
+<div class="eyebrow">
+       Learn at your own pace
+      </div>
+<h1>
+       Welcome To Digital Literacy
+      </h1>
+<p><h3>
+       Digital literacy means knowing how to use a mobile phone,
+    the internet and apps with confidence and safety.
+    You do not need to be young or technical.
+    You only need to take one small step at a time.
+      </p></h3>
+<div class="hero-art">
+<div>
+<h3>
+         Small steps. More confidence.
+        </h3>
+<p><h3>
+         Choose a lesson and learn at your own pace.
+        </p></h3>
+</div>
+<div class="hero-icon">
+        📱
+       </div>
+</div>
+<figure class="lesson-illustration welcome-illustration"><img alt="Illustration showing people communicating through a smartphone" loading="lazy" src="images/digital-literacy-welcome.png"/><b><figcaption>Technology can help us stay connected and confident.</figcaption></b></figure></div>
+<div class="card">
+<h2>
+       Why digital literacy is important
+      </h2>
+<div class="grid">
+<div class="info-card">
+<div class="emoji">
+         ❤️
+        </div>
+<h3>
+         Stay close to family
+        </h3>
+<p><b>
+         See your children and grandchildren on video calls.
+        </p></b>
+</div>
+<div class="info-card">
+<div class="emoji">
+         💳
+        </div>
+<h3>
+         Pay without queues
+        </h3>
+<p>
+         <b>Pay electricity, phone and shop bills from your home.</b>
+        </p>
+</div>
+<div class="info-card">
+<div class="emoji">
+         🏠
+        </div>
+<h3>
+         Use services from home
+        </h3>
+<p>
+         <b>Access pensions, health appointments and online services.</b>
+        </p>
+</div>
+<div class="info-card">
+<div class="emoji">
+         🛡️
+        </div>
+<h3>
+         Protect your savings
+        </h3>
+<p>
+         <b>Learn how online fraud happens and how to avoid it.</b>
+        </p>
+</div>
+<div class="info-card">
+<div class="emoji">
+         🌱
+        </div>
+<h3>
+         Feel independent
+        </h3>
+<p>
+         <b>Learn to send documents and photos yourself.
+         </b>
+        </p>
+</div>
+<div class="info-card">
+<div class="emoji">
+         🎵
+        </div>
+<h3>
+         Enjoy learning
+        </h3>
+<p>
+         <b>Listen to music, watch news and follow your hobbies.</b>
+        </p>
+</div>
+</div>
+</div>
+<div class="card">
+<h2>
+       Three golden rules to remember always
+      </h2>
+<div class="rule">
+<b>
+        1. Never tell anyone your OTP or PIN.
+       </b>
+       Not your bank, not the police and not unknown callers
+      </div>
+<div class="rule">
+<b>
+        2. No real bank asks for secrets by phone or message.
+       </b>
+       If someone does, it is a scam.
+      </div>
+<div class="rule">
+<b>
+        3. When in doubt, stop and ask.
+       </b>
+       Put the phone down and ask someone you trust.
+      </div>
+<div class="rule success">
+<b>
+        Remember:
+       </b>
+       Making mistakes while practising is perfectly fine.
+        Take your time and learn slowly.
+      </div>
+</div>
+<div class="card">
+<h2>
+       Start learning
+      </h2>
+<p>
+       <i><b>Choose your first lesson from the menu.</b></i>
+      </p>
+<button class="action primary" data-page="lesson1" type="button">
+       Start Lesson 1 →
+      </button>
+</div>
+</section>
+<!-- LESSON 1 -->
+<section hidden="True" id="lesson1">
+<div class="card">
+<div class="eyebrow">
+       Lesson 1
+      </div>
+<h2>
+       How to use GPay
+      </h2>
+<p>
+       <b>GPay (Google Pay) is an app on your smartphone
+that sends money from your bank account to a shop or person.</b>
+      </p>
+<h3>
+       What you need before you start
+      </h3>
+<ul>
+<li>
+        <b>A smartphone connected to the internet.</b>
+       </li>
+<li>
+        <b>A SIM card linked to your bank account.</b>
+       </li>
+<li>
+        <b>A bank account and debit card.</b>
+       </li>
+</ul>
+<div class="rule">
+<b>
+        Useful words:
+       </b>
+       <i><h4>UPI is the system that moves money between bank accounts.
+OTP is a one-time code.
+UPI PIN is your secret number used when sending money.</h4></i>
+      </div>
+<div class="step">
+<span class="step-no">
+        1
+       </span>
+<div>
+<h3>
+         Install the app
+        </h3>
+<p>
+         <b>Open Play Store on Android or App Store on iPhone.
+Search for Google Pay. Check that the developer is Google LLC
+and tap Install.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Google Pay app listing with the Install button highlighted." loading="lazy" src="images/gpay-install.png"/><figcaption><b>Google Pay app listing with the Install button highlighted.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        2
+       </span>
+<div>
+<h3>
+         Open the app
+        </h3>
+<p>
+         <b>Enter your mobile number that is linked to your bank account.
+Tap Next.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Google Pay asks for the mobile number linked to the bank account." loading="lazy" src="images/gpay-mobile-number.png"/><figcaption><b>Google Pay asks for the mobile number linked to the bank account.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        3
+       </span>
+<div>
+<h3>
+         Enter the OTP
+        </h3>
+<p>
+         <b>Your phone receives a six-digit code.
+Enter it only inside the app you opened yourself.
+Never share it with anyone.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Example: OTP verification screen. Never share a real OTP." loading="lazy" src="images/gpay-otp.png"/><figcaption><b>Example: OTP verification screen. Never share a real OTP.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        4
+       </span>
+<div>
+<h3>
+         Choose your bank
+        </h3>
+<p>
+         <b>Select your bank from the list.
+The app will find the account linked to your mobile number.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Example: screen for choosing the bank linked to the mobile number." loading="lazy" src="images/gpay-bank-selection.png"/><figcaption><b>Example: screen for choosing the bank linked to the mobile number.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        5
+       </span>
+<div>
+<h3>
+         Create your UPI PIN
+        </h3>
+<p>
+         <b>Follow the bank's verification steps.
+Create a secret PIN that nobody can guess.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Illustration of setting a UPI PIN. Keep the real PIN secret." loading="lazy" src="images/gpay-upi-pin.png"/><figcaption><b>Illustration of setting a UPI PIN. Keep the real PIN secret.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        6
+       </span>
+<div>
+<h3>
+         Know your home screen
+        </h3>
+<p>
+         <b>Common options include Scan QR Code,
+Pay Phone Number, Bank Transfer and Check Balance.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Google Pay home screen showing common payment options." loading="lazy" src="images/gpay-home-screen.png"/><figcaption><b>Google Pay home screen showing common payment options.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        7
+       </span>
+<div>
+<h3>
+         Scan a QR code
+        </h3>
+<p>
+         <b>Tap Scan QR Code and point your camera at the shop's code.
+Enter the amount and check the recipient's name.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Example: payment screen. Verify the recipient and amount before paying." loading="lazy" src="images/gpay-payment-details.png"/><figcaption><b>Example: payment screen. Verify the recipient and amount before paying.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        8
+       </span>
+<div>
+<h3>
+         See the green tick
+        </h3>
+<p>
+         <b>Wait for Payment Successful before leaving the shop.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Example: payment successful confirmation screen." loading="lazy" src="images/gpay-payment-success.png"/><figcaption><b>Example: payment successful confirmation screen.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        9
+       </span>
+<div>
+<h3>
+         Check your balance
+        </h3>
+<p>
+         <b>Tap Check Balance and follow your bank's verification steps.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration step-illustration"><img alt="Example: screen asking for UPI PIN before checking account balance." loading="lazy" src="images/gpay-check-balance.png"/><figcaption><b>Example: screen asking for UPI PIN before checking account balance.</b></figcaption></figure>
+<div class="rule warning">
+<b>
+        Careful: Your PIN is only for paying.
+       </b>
+       You never enter your PIN to receive money.
+      </div>
+<div class="rule success">
+<b>
+        Practise first:
+       </b>
+       Ask a trusted family member to help you practise with a small amount.
+      </div>
+</div>
+</section>
+<!-- LESSON 2 -->
+<section hidden="True" id="lesson2">
+<div class="card">
+<div class="eyebrow">
+       Lesson 2
+      </div>
+<h2>
+       How to prevent cyber fraud
+      </h2>
+<p>
+       <h4>Scammers pretend to be your bank, police, courier
+or even a relative. They want you to act quickly.
+Learn these rules to stay safe.</h4>
+      </p>
+<div class="step">
+<span class="step-no">
+        1
+       </span>
+<div>
+<h3>
+         Never share OTP, PIN, CVV or password
+        </h3>
+<p>
+         <b>These secrets belong only to you.
+No bank worker or police officer needs them.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/12th.PNG"/><figcaption><b>Do not share your OTP,CVV or Password.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        2
+       </span>
+<div>
+<h3>
+         Banks do not ask for secrets on the phone
+        </h3>
+<p>
+         <b>If a caller says your card will be blocked,
+hang up and contact your bank using its official number.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/unknown-no.PNG"/><figcaption><b>Do not share any bank details to unknown number</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        3
+       </span>
+<div>
+<h3>
+         Do not press unknown links
+        </h3>
+<p>
+         <b>Messages like Your account will be blocked
+or Update KYC now may be fake.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/kyc.PNG"/><figcaption><b>Do not click on random unknown links</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        4
+       </span>
+<div>
+<h3>
+         Beware of prizes and lotteries
+        </h3>
+<p>
+         <b>Unexpected prizes and jobs asking for registration fees
+may be scams.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/Prices.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        5
+       </span>
+<div>
+<h3>
+         You never pay to receive money
+        </h3>
+<p>
+         <b>Entering your UPI PIN after pressing Pay sends money
+from your account.</b>
+        </p>
+</div>
+</div><figure class="lesson-illustration fraud-illustration"><img alt="Fake payment request showing that receiving money does not require entering a UPI PIN" loading="lazy" src="images/cyber-fraud-warning.png"/><figcaption><b>A payment request can send money out of your account. Never enter your UPI PIN just to receive money.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        6
+       </span>
+<div>
+<h3>
+         Do not install unknown apps
+        </h3>
+<p>
+         <b>Strangers may ask you to install screen-sharing apps
+to control your phone.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/remote-control.PNG"/><figcaption><b>Do not install any unknown apps and Screen sharing apps</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        7
+       </span>
+<div>
+<h3>
+         Lock your phone
+        </h3>
+<p>
+         <b>Use a screen lock and download apps only
+from official app stores.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/screen-lock.PNG"/><figcaption><b>Add Screen Lock for Security.</b></figcaption></figure>
+<div class="step">
+<span class="step-no">
+        8
+       </span>
+<div>
+<h3>
+         Fast and secret is a warning sign
+        </h3>
+<p>
+         <b>If someone makes you feel afraid or forces you
+to act quickly, stop and ask someone you trust.</b>
+        </p>
+</div>
+</div>
+<div class="rule warning">
+<b>
+        The three-question test:
+       </b>
+<ul>
+<li>
+         Did I start this contact or did a stranger?
+        </li>
+<li>
+         Are they asking for money, a code or PIN?
+        </li>
+<li>
+         Are they making me hurry or feel afraid?
+        </li>
+</ul>
+       If you are unsure, stop and verify independently.
+      </div>
+</div>
+</section>
+<!-- LESSON 3 -->
+<section hidden="True" id="lesson3">
+<div class="card">
+<div class="eyebrow">
+       Lesson 3
+      </div>
+<h2>
+       What to do if you get caught in an online scam
+      </h2>
+<p>
+       <h4>It can happen to anyone. It is not your fault.
+What matters is acting quickly.</h4>
+      </p>
+<div class="step">
+<span class="step-no">
+        1
+       </span>
+<div>
+<h3>
+         Stop and stay calm
+        </h3>
+<p>
+         <b>Do not send more money or enter more codes.
+Stop replying to the scammer.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/stop.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        2
+       </span>
+<div>
+<h3>
+         Call your bank immediately
+        </h3>
+<p>
+         <b>Use the customer-care number on your card or passbook.
+Ask the bank to block affected cards or UPI access.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/costumer-care.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        3
+       </span>
+<div>
+<h3>
+         Call cyber crime helpline 1930
+        </h3>
+<p>
+         <b>In India, call 1930 as soon as possible
+to report online financial fraud.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/cyber-crime.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        4
+       </span>
+<div>
+<h3>
+         Save the proof
+        </h3>
+<p>
+         <b>Keep screenshots of messages, phone numbers
+and payment receipts.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/proof.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        5
+       </span>
+<div>
+<h3>
+         Report on the government website
+        </h3>
+<p>
+         <b>Visit cybercrime.gov.in and follow the instructions
+to file a complaint.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/reportcyber.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        6
+       </span>
+<div>
+<h3>
+         Visit your nearest police station
+        </h3>
+<p>
+         <b>Take your ID, screenshots and bank details.
+Keep a copy of the complaint number.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/police.png"/></figure>
+<div class="step">
+<span class="step-no">
+        7
+       </span>
+<div>
+<h3>
+         Change your passwords
+        </h3>
+<p>
+         <b>Change your email and affected app passwords.
+Remove suspicious apps.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/changepassword.png"/></figure>
+<div class="rule success">
+<b>
+        Tell someone you trust.
+       </b>
+       Never pay someone who promises to recover your money
+for a fee.
+      </div>
+<p>
+       <b>The '1930' helpline and "cybercrime.gov.in" website are for India.</b>
+      </p>
+</div>
+</section>
+<!-- LESSON 4 -->
+<section hidden="True" id="lesson4">
+<div class="card">
+<div class="eyebrow">
+       Lesson 4
+      </div>
+<h2>
+       Converting a photo to PDF
+      </h2>
+<p>
+       <h4>Banks, offices and schools often ask for a document as a PDF.
+You can convert a photo into a PDF using a website.</h4>
+      </p>
+<h3>
+       Useful websites
+      </h3>
+<div class="grid">
+<div class="info-card">
+<h3>
+         iLovePDF
+        </h3>
+<p>
+         <a href="https://www.ilovepdf.com">I Love PDF</a>
+        </p>
+<p>
+         <b>Choose JPG to PDF.</b>
+        </p>
+</div>
+<div class="info-card">
+<h3>
+         Smallpdf
+        </h3>
+<p>
+         <a href="https://www.smallpdf.com">Small PDF</a>
+
+        </p>
+<p>
+         <b>Choose JPG to PDF.</b>
+        </p>
+</div>
+</div>
+<div class="step">
+<span class="step-no">
+        1
+       </span>
+<div>
+<h3>
+         Open the website
+        </h3>
+<p>
+         <b>Open Chrome and type ilovepdf.com.
+Choose JPG to PDF.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/ilovepdf.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        2
+       </span>
+<div>
+<h3>
+         Select your photo
+        </h3>
+<p>
+         <b>Tap Select Images.
+Choose the picture from Gallery or Photos.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/select-img.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        3
+       </span>
+<div>
+<h3>
+         Tap Convert
+        </h3>
+<p>
+         <b>Check your photo and tap Convert to PDF.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/convert.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        4
+       </span>
+<div>
+<h3>
+         Download the PDF
+        </h3>
+<p>
+         <b>Tap Download.
+Your PDF will be saved in the Downloads folder.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/download.PNG"/></figure>
+<div class="rule warning">
+<b>
+        Protect private papers:
+       </b>
+       Avoid uploading Aadhaar, PAN cards or bank documents
+to websites you do not trust.
+      </div>
+</div>
+</section>
+<!-- LESSON 5 -->
+<section hidden="True" id="lesson5">
+<div class="card">
+<div class="eyebrow">
+       Lesson 5
+      </div>
+<h2>
+       Converting a photo to JPG
+      </h2>
+<p>
+       <h4>Some websites only accept pictures in JPG format.
+You can convert PNG, WebP or HEIC pictures to JPG.</h4>
+      </p>
+<h3>
+       Useful websites
+      </h3>
+<div class="grid">
+<div class="info-card">
+<h3>
+         iLoveIMG
+        </h3>
+<p>
+         <a href="https://www.iloveimg.com">ILoveimg</a>
+        </p>
+<p>
+         <b>Choose Convert to JPG.</b>
+        </p>
+</div>
+<div class="info-card">
+<h3>
+         CloudConvert
+        </h3>
+<p>
+         <a href="https://cloudconvert.com">CloudConvert</a>
+        </p>
+<p>
+         <b>Supports many image formats.</b>
+        </p>
+</div>
+</div>
+<div class="step">
+<span class="step-no">
+        1
+       </span>
+<div>
+<h3>
+         Open the website
+        </h3>
+<p>
+         <b>Open iloveimg.com and choose Convert to JPG.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/ilovepdf.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        2
+       </span>
+<div>
+<h3>
+         Choose your picture
+        </h3>
+<p>
+         <b>Tap Select Images and choose your photo.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/select-img.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        3
+       </span>
+<div>
+<h3>
+         Tap Convert to JPG
+        </h3>
+<p>
+         <b>Check your picture and start conversion.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/convert.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        4
+       </span>
+<div>
+<h3>
+         Download your JPG
+        </h3>
+<p>
+         <b>Tap Download.
+The converted picture will be saved on your phone.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/download.PNG"/></figure>
+<div class="rule">
+<b>
+        Good to know:
+       </b>
+       A file ending in .jpg is a JPG image.
+      </div>
+<div class="rule warning">
+<b>
+        Protect private pictures:
+       </b>
+       Do not upload identity cards or bank papers
+to unknown websites.
+      </div>
+</div>
+</section>
+<!-- LESSON 6 -->
+<section hidden="True" id="lesson6">
+<div class="card">
+<div class="eyebrow">
+       Lesson 6
+      </div>
+<h2>
+       Converting PDF to JPG
+      </h2>
+<p>
+       <h4>Sometimes you receive a PDF but a website or WhatsApp
+asks for a picture instead.
+You can convert each PDF page into a JPG image.</h4>
+      </p>
+<h3>
+       Useful websites
+      </h3>
+<div class="grid">
+<div class="info-card">
+<h3>
+         iLovePDF
+        </h3>
+<p>
+         <a href="https://ilovepdf.com">ILovePDF</a>
+        </p>
+<p>
+         <b>Choose PDF to JPG.</b>
+        </p>
+</div>
+<div class="info-card">
+<h3>
+         Smallpdf
+        </h3>
+<p>
+         <a href="https://smallpdf.com">smallPdf</a>
+        </p>
+<p>
+         <b>Choose PDF to JPG.</b>
+        </p>
+</div>
+</div>
+<div class="step">
+<span class="step-no">
+        1
+       </span>
+<div>
+<h3>
+         Open the website
+        </h3>
+<p>
+         <b>Open ilovepdf.com and select PDF to JPG.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/ilovepdf.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        2
+       </span>
+<div>
+<h3>
+         Choose your PDF
+        </h3>
+<p>
+         <b>Tap Select PDF File and select your document.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="Don't share otp to anyone" loading="lazy" src="images/select-img.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        3
+       </span>
+<div>
+<h3>
+         Tap Convert to JPG
+        </h3>
+<p>
+         <b>Choose Page to JPG and tap Convert.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="" loading="lazy" src="images/convert.PNG"/></figure>
+<div class="step">
+<span class="step-no">
+        4
+       </span>
+<div>
+<h3>
+         Download the pictures
+        </h3>
+<p>
+         <b>Tap Download.
+If the result is a ZIP file, extract it to see the images.</b>
+        </p>
+</div>
+</div>
+<figure class="lesson-illustration step-illustration"><img alt="" loading="lazy" src="images/download.PNG"/></figure>
+<div class="rule">
+<b>
+        Quick way for one page:
+       </b>
+       Open your PDF and take a screenshot.
+A screenshot is already a picture.
+      </div>
+<div class="rule warning">
+<b>
+        Protect private papers:
+       </b>
+       Do not upload bank statements or Aadhaar documents
+to unknown websites.
+      </div>
+</div>
+</section>
+<!-- PROFILE PAGE -->
+<section hidden id="profile">
+<div class="card">
+<h2>My profile</h2>
+<div id="profile-content"></div>
+<button class="action primary" data-page="home" type="button">Back to Welcome</button>
+</div>
+</section>
+<!-- PREVIOUS AND NEXT BUTTONS -->
+<div class="actions" hidden="" id="actions">
+<button class="action" data-action="previous" type="button">
+      ← Previous
+     </button>
+<button class="action primary" data-action="next" type="button">
+      Next Lesson →
+     </button>
+</div>
+<footer>
+     <h3><b>Digital Literacy Guide | Learn safely, one step at a time.</b></h3>
+    </footer>
+</main>
+</div>
+<script defer src="db.js"></script>
+<script defer src="questions.js"></script>
+<script defer src="translations-ui.js"></script>
+<script defer src="translations-home.js"></script>
+<script defer src="translations-lessons.js"></script>
+<script defer src="translations-quiz.js"></script>
+<script defer src="i18n.js"></script>
+<script defer src="app.js"></script>
+<script defer src="quiz.js"></script>
+<script defer src="profile.js"></script>
+<script defer src="auth.js"></script>
+</body>
+</html>
