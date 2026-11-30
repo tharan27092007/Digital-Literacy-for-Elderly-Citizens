@@ -5,9 +5,13 @@
 }
 
 body {
+<<<<<<< HEAD
     font-family: Arial, "Nirmala UI", "Noto Sans Kannada", "Noto Sans Telugu",
         "Noto Sans Tamil", "Noto Sans Malayalam", sans-serif;
     overflow-wrap: break-word;
+=======
+    font-family: Arial, sans-serif;
+>>>>>>> 126e9a5031ac4699910b16a6c13f1546643a1b81
     background: #f5f7fb;
     color: #172033;
     line-height: 1.6;
@@ -371,6 +375,7 @@ button:focus-visible {
         padding: 10px;
     }
 }
+<<<<<<< HEAD
 
 
 /* Login page */
@@ -681,3 +686,5 @@ header {
         font-weight: bold;
     }
 }
+=======
+>>>>>>> 126e9a5031ac4699910b16a6c13f1546643a1b81

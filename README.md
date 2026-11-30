@@ -2,6 +2,7 @@
 
 ## Run the website
 1. Extract/open this folder in VS Code.
+<<<<<<< HEAD
 2. Keep all the files and `images/` in their current relative locations.
 3. Open `index.html` in Chrome or Edge, or use the VS Code Live Server extension.
 4. Choose "Create an account", then log in.
@@ -29,11 +30,16 @@ Pictures (screenshots) are not translated.
 ## Profile
 The 👤 button shows the chosen language, how many modules are finished (quiz passed) and how many
 attempts it took to pass each one.
+=======
+2. Keep `index.html`, `css/`, `js/`, and `images/` in their current relative locations.
+3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+>>>>>>> 126e9a5031ac4699910b16a6c13f1546643a1b81
 
 ## Project structure
 ```text
 digital-literacy-guide/
 ├── index.html
+<<<<<<< HEAD
 ├── style.css
 ├── app.js          lesson navigation
 ├── db.js           database
@@ -44,6 +50,12 @@ digital-literacy-guide/
 ├── i18n.js         language switching
 ├── translations-ui.js, translations-home.js,
 │   translations-lessons.js, translations-quiz.js
+=======
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js
+>>>>>>> 126e9a5031ac4699910b16a6c13f1546643a1b81
 └── images/
     ├── digital-literacy-welcome.png
     ├── gpay-install.png
